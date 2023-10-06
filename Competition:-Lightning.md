@@ -1,4 +1,8 @@
-# The [Bitcoin Lightning Network](https://lightning.network).
+# Lightning Network
+
+The [Bitcoin Lightning Network](https://lightning.network).
+
+See 2015 Whitepaper, [Wikipedia article](https://en.wikipedia.org/wiki/Lightning_Network), etc.
 
 ## Pros
 - It's the original state channel network.
@@ -8,3 +12,4 @@
 ## Cons
 - It is Bitcoin-to-Bitcoin only.
 - Worst-case confirmation delay is very large (over one week), making cross-currency transfers unaffordable (too much volatility).
+- Conversely, it's not clear to me just how fast you have to react uncensored to get out of an adversarial challenge, but that part looks less than perfectly safe.
